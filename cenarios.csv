@@ -1,0 +1,4 @@
+codigo,nome,material_original,material_novo,armadura_nova_pct_vol
+C01,Pilares de madeira para betao,360_Glulam-GL24h,360_Concrete-C30/37-XC1,1.25
+C02,Betao C30 para madeira,360_Concrete-C30/37-XC1,360_Glulam-GL24h,0.0
+C03,Betao C30 para betao C12,360_Concrete-C30/37-XC1,360_Concrete-C12/15-X0,1.0

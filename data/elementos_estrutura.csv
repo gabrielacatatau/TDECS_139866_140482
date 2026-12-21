@@ -1,0 +1,500 @@
+id,categoria,piso,material,dim_largura_m,dim_profundidade_m,dim_altura_m,armadura_pct_vol
+TVN-001,Camada de tout-venant,Piso -2,360_Tout-venant,24.24,19.224,0.46,0
+ENS-001,Ensoleiramento,Piso -2,360_Concrete-C25/30-XC2,22.74,15.877,0.3,1.25
+ENS-002,Ensoleiramento,Piso -2,360_Concrete-C25/30-XC2,6.66,4.763,0.5,1.25
+ENS-003,Ensoleiramento,Piso -2,360_Concrete-C25/30-XC2,5.43,3.056,0.5,1.25
+ENS-004,Ensoleiramento,Piso -2,360_Concrete-C25/30-XC2,2.88,2.86,0.5,1.25
+LAN-001,Lanço de escada,Piso -2,360_Concrete-C30/37-XC1,1.43,2.8,0.306,1.25
+LAN-002,Lanço de escada,Piso -2,360_Concrete-C30/37-XC1,1.43,2.8,0.322,1.25
+MAS-001,Massame,Piso -2,360_Concrete-C25/30-XC2,24.24,21.799,0.14,0.2
+MUR-001,Muro de suporte,Piso -2,360_Concrete-C30/37-XC4,24.54,0.3,3.65,1.3
+MUR-002,Muro de suporte,Piso -2,360_Concrete-C30/37-XC4,22.54,0.3,3.65,1.3
+MUR-003,Muro de suporte,Piso -2,360_Concrete-C30/37-XC4,24.54,0.3,0.5,1.3
+MUR-004,Muro de suporte,Piso -2,360_Concrete-C30/37-XC4,24.54,0.3,3.65,1.3
+MUR-005,Muro de suporte,Piso -2,360_Concrete-C30/37-XC4,24.84,0.3,0.5,1.3
+MUR-006,Muro de suporte,Piso -2,360_Concrete-C30/37-XC4,22.54,0.3,0.464,1.3
+MUR-007,Muro de suporte,Piso -2,360_Concrete-C30/37-XC4,22.24,0.3,0.5,1.3
+MUR-008,Muro de suporte,Piso -2,360_Concrete-C30/37-XC4,22.24,0.3,3.65,1.3
+PAR-001,Parede,Piso -2,360_Concrete-C30/37-XC1,5.485,0.25,3.004,1.0
+PAR-002,Parede,Piso -2,360_Concrete-C30/37-XC1,5.761,0.25,1.83,1.0
+PAR-003,Parede,Piso -2,360_Concrete-C30/37-XC1,6.875,0.25,3.495,1.0
+PAR-004,Parede,Piso -2,360_Concrete-C30/37-XC1,2.246,0.25,3.446,1.0
+PAR-005,Parede,Piso -2,360_Concrete-C30/37-XC1,5.61,0.25,3.65,1.0
+PAR-006,Parede,Piso -2,360_Concrete-C30/37-XC1,3.513,0.25,3.65,1.0
+PAR-007,Parede,Piso -2,360_Concrete-C30/37-XC1,2.38,0.25,3.65,1.0
+PAR-008,Parede,Piso -2,360_Concrete-C30/37-XC1,2.11,0.25,3.65,1.0
+PAR-009,Parede,Piso -2,360_Concrete-C30/37-XC1,2.13,0.25,3.65,1.0
+PAR-010,Parede,Piso -2,360_Concrete-C30/37-XC1,4.319,0.25,3.65,1.0
+PEF-001,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,5.61,0.25,0.4,1.0
+PEF-002,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,3.513,0.25,0.4,1.0
+PEF-003,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,5.36,0.25,0.4,1.0
+PEF-004,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,2.38,0.25,1.2,1.0
+PEF-005,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,2.11,0.25,1.2,1.0
+PEF-006,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,2.13,0.25,1.2,1.0
+PEF-007,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,4.319,0.25,0.26,1.0
+PEF-008,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,2.269,0.25,0.26,1.0
+PEF-009,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,1.86,0.25,1.2,1.0
+PEF-010,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,1.43,0.25,0.36,1.0
+PEF-011,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,2.86,0.5,0.176,1.0
+PEF-012,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,2.38,0.5,0.166,1.0
+PEF-013,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,2.36,0.5,0.166,1.0
+PEF-014,Parede enterrada (fundação),Piso -2,360_Concrete-C25/30-XC2,1.88,0.5,0.15,1.0
+PAT-001,Patamar de escada,Piso -2,360_Concrete-C30/37-XC1,3.263,1.006,0.2,1.25
+PIL-001,Pilar,Piso -2,360_Glulam-GL24h,0.25,0.6,3.65,0
+PIL-002,Pilar,Piso -2,360_Glulam-GL24h,0.25,0.6,3.65,0
+PIL-003,Pilar,Piso -2,360_Glulam-GL24h,0.25,0.6,3.65,0
+PIL-004,Pilar,Piso -2,360_Glulam-GL24h,0.25,0.6,3.65,0
+PIL-005,Pilar,Piso -2,360_Glulam-GL24h,0.25,0.6,3.65,0
+PIL-006,Pilar,Piso -2,360_Glulam-GL24h,0.25,0.6,3.65,0
+PIL-007,Pilar,Piso -2,360_Glulam-GL24h,0.25,0.6,3.65,0
+PIL-008,Pilar,Piso -2,360_Glulam-GL24h,0.25,0.6,3.65,0
+PIL-009,Pilar,Piso -2,360_Glulam-GL24h,0.25,0.6,3.45,0
+PIL-010,Pilar,Piso -2,360_Glulam-GL24h,0.25,0.6,3.65,0
+PIL-011,Pilar,Piso -2,360_Glulam-GL24h,0.25,0.6,0.3,0
+PIL-012,Pilar,Piso -2,360_Glulam-GL24h,0.25,0.6,3.65,0
+SPC-001,Sapata contínua,Piso -2,360_Concrete-C25/30-XC2,2.549,1.461,0.5,0.9
+SPC-002,Sapata contínua,Piso -2,360_Concrete-C25/30-XC2,5.021,1.284,0.5,0.9
+SPC-003,Sapata contínua,Piso -2,360_Concrete-C25/30-XC2,2.38,1.412,0.5,0.9
+SPC-004,Sapata contínua,Piso -2,360_Concrete-C25/30-XC2,7.6,1.5,0.5,0.9
+SPC-005,Sapata contínua,Piso -2,360_Concrete-C25/30-XC2,2.865,1.025,0.5,0.9
+SPC-006,Sapata contínua,Piso -2,360_Concrete-C25/30-XC2,22.74,1.05,0.4,0.9
+SPC-007,Sapata contínua,Piso -2,360_Concrete-C25/30-XC2,22.84,1.05,0.4,0.9
+SPC-008,Sapata contínua,Piso -2,360_Concrete-C25/30-XC2,23.79,1.05,0.4,0.9
+SPC-009,Sapata contínua,Piso -2,360_Concrete-C25/30-XC2,21.79,1.05,0.4,0.9
+SPI-001,Sapata isolada,Piso -2,360_Concrete-C25/30-XC2,2.0,2.0,0.6,0.75
+SPI-002,Sapata isolada,Piso -2,360_Concrete-C25/30-XC2,2.0,2.0,0.6,0.75
+SPI-003,Sapata isolada,Piso -2,360_Concrete-C25/30-XC2,2.0,2.0,0.6,0.75
+SPI-004,Sapata isolada,Piso -2,360_Concrete-C25/30-XC2,2.0,2.0,0.6,0.75
+SPI-005,Sapata isolada,Piso -2,360_Concrete-C25/30-XC2,2.0,2.0,0.6,0.75
+SPI-006,Sapata isolada,Piso -2,360_Concrete-C25/30-XC2,2.0,2.0,0.6,0.75
+SPI-007,Sapata isolada,Piso -2,360_Concrete-C25/30-XC2,2.0,2.0,0.6,0.75
+SPI-008,Sapata isolada,Piso -2,360_Concrete-C25/30-XC2,4.55,2.0,0.6,0.75
+LAJ-001,Laje,Piso -1,360_Concrete-C30/37-XC1,24.34,17.92,0.2,1.15
+LAJ-002,Laje,Piso -1,360_Concrete-C30/37-XC1,6.372,3.08,0.2,1.15
+LAJ-003,Laje,Piso -1,360_Concrete-C30/37-XC1,11.95,3.782,0.2,1.15
+LAJ-004,Laje,Piso -1,360_Concrete-C30/37-XC1,6.47,3.02,0.2,1.15
+LAN-003,Lanço de escada,Piso -1,360_Concrete-C30/37-XC1,1.43,2.8,0.304,1.25
+LAN-004,Lanço de escada,Piso -1,360_Concrete-C30/37-XC1,1.43,1.96,0.319,1.25
+MUR-009,Muro de suporte,Piso -1,360_Concrete-C30/37-XC4,24.54,0.3,3.15,1.3
+MUR-010,Muro de suporte,Piso -1,360_Concrete-C30/37-XC4,22.54,0.3,3.15,1.3
+MUR-011,Muro de suporte,Piso -1,360_Concrete-C30/37-XC4,24.54,0.3,2.888,1.3
+MUR-012,Muro de suporte,Piso -1,360_Concrete-C30/37-XC4,22.24,0.3,3.15,1.3
+PAR-011,Parede,Piso -1,360_Concrete-C30/37-XC1,5.485,0.25,2.506,1.0
+PAR-012,Parede,Piso -1,360_Concrete-C30/37-XC1,6.875,0.25,0.441,1.0
+PAR-013,Parede,Piso -1,360_Concrete-C30/37-XC1,2.246,0.25,2.946,1.0
+PAR-014,Parede,Piso -1,360_Concrete-C30/37-XC1,8.145,0.25,0.371,1.0
+PAR-015,Parede,Piso -1,360_Concrete-C30/37-XC1,5.61,0.25,3.15,1.0
+PAR-016,Parede,Piso -1,360_Concrete-C30/37-XC1,3.513,0.25,3.15,1.0
+PAR-017,Parede,Piso -1,360_Concrete-C30/37-XC1,2.38,0.25,3.15,1.0
+PAR-018,Parede,Piso -1,360_Concrete-C30/37-XC1,2.11,0.25,3.15,1.0
+PAR-019,Parede,Piso -1,360_Concrete-C30/37-XC1,2.13,0.25,3.15,1.0
+PAT-002,Patamar de escada,Piso -1,360_Concrete-C30/37-XC1,3.263,1.004,0.2,1.25
+PIL-013,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-014,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-015,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,2.45,0
+PIL-016,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,2.55,0
+PIL-017,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,2.55,0
+PIL-018,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,2.646,0
+PIL-019,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,2.55,0
+PIL-020,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,2.55,0
+PIL-021,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-022,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,2.45,0
+PIL-023,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,3.15,0
+PIL-024,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,2.55,0
+PIL-025,Pilar,Piso -1,360_Glulam-GL24h,0.25,0.6,3.15,0
+VIG-001,Viga,Piso -1,360_Concrete-C30/37-XC1,0.25,3.263,0.55,1.9
+VIG-002,Viga,Piso -1,360_Concrete-C30/37-XC1,0.25,1.86,0.8,1.9
+ENC-001,Enchimento,Piso 0,360_Concrete-C12/15-X0,1.43,0.28,0.059,0.0
+LAJ-005,Laje,Piso 0,360_Concrete-C30/37-XC1,24.34,19.293,0.2,1.15
+LAJ-006,Laje,Piso 0,360_Concrete-C30/37-XC1,3.895,1.122,0.2,1.15
+LAJ-007,Laje,Piso 0,360_Concrete-C30/37-XC1,11.85,3.501,0.2,1.15
+LAJ-008,Laje,Piso 0,360_Concrete-C30/37-XC1,3.19,3.12,0.2,1.15
+LAN-005,Lanço de escada,Piso 0,360_Concrete-C30/37-XC1,1.805,2.24,0.298,1.25
+LAN-006,Lanço de escada,Piso 0,360_Concrete-C30/37-XC1,1.43,2.24,0.318,1.25
+MEC-001,Maciço de escada,Piso 0,360_Concrete-C30/37-XC1,4.147,0.906,0.647,0.6
+PAR-020,Parede,Piso 0,360_Concrete-C30/37-XC1,2.025,0.2,0.231,1.0
+PAR-021,Parede,Piso 0,360_Concrete-C30/37-XC1,5.485,0.25,0.098,1.0
+PAR-022,Parede,Piso 0,360_Concrete-C30/37-XC1,5.485,0.25,2.803,1.0
+PAR-023,Parede,Piso 0,360_Concrete-C30/37-XC1,5.61,0.25,0.1,1.0
+PAR-024,Parede,Piso 0,360_Concrete-C30/37-XC1,5.61,0.25,2.95,1.0
+PAR-025,Parede,Piso 0,360_Concrete-C30/37-XC1,3.513,0.25,0.1,1.0
+PAR-026,Parede,Piso 0,360_Concrete-C30/37-XC1,3.513,0.25,2.95,1.0
+PAR-027,Parede,Piso 0,360_Concrete-C30/37-XC1,2.38,0.25,0.1,1.0
+PAR-028,Parede,Piso 0,360_Concrete-C30/37-XC1,2.38,0.25,2.95,1.0
+PAR-029,Parede,Piso 0,360_Concrete-C30/37-XC1,2.11,0.25,0.1,1.0
+PAR-030,Parede,Piso 0,360_Concrete-C30/37-XC1,2.11,0.25,2.95,1.0
+PAR-031,Parede,Piso 0,360_Concrete-C30/37-XC1,2.13,0.25,0.1,1.0
+PAR-032,Parede,Piso 0,360_Concrete-C30/37-XC1,2.13,0.25,2.95,1.0
+PAR-033,Parede,Piso 0,360_Concrete-C30/37-XC1,1.805,0.25,0.06,1.0
+PAT-003,Patamar de escada,Piso 0,360_Concrete-C30/37-XC1,3.263,1.317,0.2,1.25
+PIL-026,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-027,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-028,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-029,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-030,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-031,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-032,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-033,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-034,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-035,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-036,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-037,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-038,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-039,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-040,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-041,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-042,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-043,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-044,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,2.73,0
+PIL-045,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-046,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-047,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-048,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-049,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-050,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-051,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-052,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-053,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-054,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-055,Pilar,Piso 0,360_Glulam-GL24h,0.25,0.6,2.95,0
+VIG-003,Viga,Piso 0,360_Concrete-C30/37-XC1,0.25,4.503,0.6,1.9
+VIG-004,Viga,Piso 0,360_Concrete-C30/37-XC1,0.25,3.24,0.416,1.9
+VIG-005,Viga,Piso 0,360_Concrete-C30/37-XC1,0.25,1.86,0.7,1.9
+VIG-006,Viga,Piso 0,360_Concrete-C30/37-XC1,0.25,3.263,0.55,1.9
+VIG-007,Viga,Piso 0,360_Concrete-C30/37-XC1,0.25,3.42,1.043,1.9
+VIG-008,Viga,Piso 0,360_Concrete-C30/37-XC1,1.5,6.895,0.4,1.3
+VIG-009,Viga,Piso 0,360_Concrete-C30/37-XC1,1.5,22.24,0.396,1.3
+VIG-010,Viga,Piso 0,360_Concrete-C30/37-XC1,1.5,7.54,0.39,1.3
+VIG-011,Viga,Piso 0,360_Concrete-C30/37-XC1,1.5,4.15,0.4,1.3
+VIG-012,Viga,Piso 0,360_Concrete-C30/37-XC1,1.5,10.54,0.5,1.3
+VIG-013,Viga,Piso 0,360_Concrete-C30/37-XC1,1.5,6.587,0.5,1.3
+ENC-002,Enchimento,Piso 1,360_Concrete-C12/15-X0,1.43,0.28,0.059,0.0
+LAJ-009,Laje,Piso 1,360_Concrete-C30/37-XC1,26.65,15.069,0.2,1.15
+LAJ-010,Laje,Piso 1,360_Concrete-C30/37-XC1,10.59,10.385,0.22,1.0
+LAN-007,Lanço de escada,Piso 1,360_Concrete-C30/37-XC1,1.43,2.24,0.298,1.25
+LAN-008,Lanço de escada,Piso 1,360_Concrete-C30/37-XC1,1.43,2.24,0.318,1.25
+PAR-034,Parede,Piso 1,360_Concrete-C30/37-XC1,5.485,0.25,0.098,1.0
+PAR-035,Parede,Piso 1,360_Concrete-C30/37-XC1,5.485,0.25,2.803,1.0
+PAR-036,Parede,Piso 1,360_Concrete-C30/37-XC1,5.61,0.25,0.1,1.0
+PAR-037,Parede,Piso 1,360_Concrete-C30/37-XC1,5.61,0.25,2.95,1.0
+PAR-038,Parede,Piso 1,360_Concrete-C30/37-XC1,3.513,0.25,0.1,1.0
+PAR-039,Parede,Piso 1,360_Concrete-C30/37-XC1,3.513,0.25,2.95,1.0
+PAR-040,Parede,Piso 1,360_Concrete-C30/37-XC1,2.38,0.25,0.1,1.0
+PAR-041,Parede,Piso 1,360_Concrete-C30/37-XC1,2.38,0.25,2.95,1.0
+PAR-042,Parede,Piso 1,360_Concrete-C30/37-XC1,2.11,0.25,0.1,1.0
+PAR-043,Parede,Piso 1,360_Concrete-C30/37-XC1,2.11,0.25,2.95,1.0
+PAR-044,Parede,Piso 1,360_Concrete-C30/37-XC1,2.13,0.25,0.1,1.0
+PAR-045,Parede,Piso 1,360_Concrete-C30/37-XC1,2.13,0.25,2.95,1.0
+PAR-046,Parede,Piso 1,360_Concrete-C30/37-XC1,1.43,0.25,0.06,1.0
+PAT-004,Patamar de escada,Piso 1,360_Concrete-C30/37-XC1,3.263,1.297,0.2,1.25
+PIL-056,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-057,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-058,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-059,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-060,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-061,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-062,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-063,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-064,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-065,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-066,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-067,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-068,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-069,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-070,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-071,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-072,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-073,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-074,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-075,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-076,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-077,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-078,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-079,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-080,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-081,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-082,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-083,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-084,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-085,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-086,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-087,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-088,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-089,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,3.05,0
+PIL-090,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-091,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-092,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-093,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-094,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-095,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-096,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-097,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-098,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.08,0
+PIL-099,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-100,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-101,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-102,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-103,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-104,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-105,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-106,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-107,Pilar,Piso 1,360_Glulam-GL24h,0.25,0.6,2.95,0
+VIG-014,Viga,Piso 1,360_Concrete-C30/37-XC1,0.2,7.32,0.3,1.9
+VIG-015,Viga,Piso 1,360_Concrete-C30/37-XC1,0.2,6.319,0.3,1.9
+VIG-016,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,4.313,0.4,1.9
+VIG-017,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,4.313,0.4,1.9
+VIG-018,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,4.663,0.4,1.9
+VIG-019,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,4.038,0.4,1.9
+VIG-020,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,4.038,0.4,1.9
+VIG-021,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,4.213,0.4,1.9
+VIG-022,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,5.64,0.4,1.9
+VIG-023,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,5.507,0.4,1.9
+VIG-024,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,4.793,0.4,1.9
+VIG-025,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,5.29,0.2,1.9
+VIG-026,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,5.008,0.208,1.9
+VIG-027,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,6.5,0.2,1.9
+VIG-028,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,0.75,0.2,1.9
+VIG-029,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,2.031,0.4,1.9
+VIG-030,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,2.03,0.4,1.9
+VIG-031,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,4.242,0.42,1.9
+VIG-032,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,4.301,0.42,1.9
+VIG-033,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,1.86,0.75,1.9
+VIG-034,Viga,Piso 1,360_Concrete-C30/37-XC1,0.25,3.263,0.55,1.9
+ENC-003,Enchimento,Piso 2,360_Concrete-C12/15-X0,1.43,0.28,0.059,0.0
+LAJ-011,Laje,Piso 2,360_Concrete-C30/37-XC1,26.65,15.165,0.2,1.15
+LAJ-012,Laje,Piso 2,360_Concrete-C30/37-XC1,10.59,10.37,0.22,1.0
+LAN-009,Lanço de escada,Piso 2,360_Concrete-C30/37-XC1,1.43,2.24,0.298,1.25
+LAN-010,Lanço de escada,Piso 2,360_Concrete-C30/37-XC1,1.43,2.24,0.318,1.25
+PAR-047,Parede,Piso 2,360_Concrete-C30/37-XC1,5.485,0.25,0.098,1.0
+PAR-048,Parede,Piso 2,360_Concrete-C30/37-XC1,5.485,0.25,2.803,1.0
+PAR-049,Parede,Piso 2,360_Concrete-C30/37-XC1,5.61,0.25,0.1,1.0
+PAR-050,Parede,Piso 2,360_Concrete-C30/37-XC1,5.61,0.25,2.95,1.0
+PAR-051,Parede,Piso 2,360_Concrete-C30/37-XC1,3.513,0.25,0.1,1.0
+PAR-052,Parede,Piso 2,360_Concrete-C30/37-XC1,3.513,0.25,2.95,1.0
+PAR-053,Parede,Piso 2,360_Concrete-C30/37-XC1,2.38,0.25,0.1,1.0
+PAR-054,Parede,Piso 2,360_Concrete-C30/37-XC1,2.38,0.25,2.95,1.0
+PAR-055,Parede,Piso 2,360_Concrete-C30/37-XC1,2.11,0.25,0.1,1.0
+PAR-056,Parede,Piso 2,360_Concrete-C30/37-XC1,2.11,0.25,2.95,1.0
+PAR-057,Parede,Piso 2,360_Concrete-C30/37-XC1,2.13,0.25,0.1,1.0
+PAR-058,Parede,Piso 2,360_Concrete-C30/37-XC1,2.13,0.25,2.95,1.0
+PAR-059,Parede,Piso 2,360_Concrete-C30/37-XC1,1.43,0.25,0.06,1.0
+PAT-005,Patamar de escada,Piso 2,360_Concrete-C30/37-XC1,3.263,1.297,0.2,1.25
+PIL-108,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-109,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-110,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-111,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-112,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-113,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-114,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-115,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-116,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-117,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-118,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-119,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-120,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-121,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-122,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-123,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-124,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-125,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-126,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-127,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-128,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-129,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-130,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-131,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-132,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-133,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-134,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-135,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-136,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-137,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-138,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-139,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-140,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-141,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-142,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-143,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-144,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-145,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-146,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-147,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-148,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-149,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-150,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-151,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-152,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-153,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-154,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-155,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-156,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-157,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-158,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-159,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+PIL-160,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-161,Pilar,Piso 2,360_Glulam-GL24h,0.25,0.6,2.95,0
+VIG-035,Viga,Piso 2,360_Concrete-C30/37-XC1,0.2,7.22,0.1,1.9
+VIG-036,Viga,Piso 2,360_Concrete-C30/37-XC1,0.2,6.219,0.3,1.9
+VIG-037,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,4.313,0.4,1.9
+VIG-038,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,4.313,0.4,1.9
+VIG-039,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,4.663,0.4,1.9
+VIG-040,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,4.038,0.4,1.9
+VIG-041,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,4.038,0.4,1.9
+VIG-042,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,4.213,0.4,1.9
+VIG-043,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,5.64,0.4,1.9
+VIG-044,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,5.507,0.4,1.9
+VIG-045,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,4.793,0.4,1.9
+VIG-046,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,5.29,0.2,1.9
+VIG-047,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,5.008,0.208,1.9
+VIG-048,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,6.5,0.2,1.9
+VIG-049,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,0.75,0.2,1.9
+VIG-050,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,2.031,0.4,1.9
+VIG-051,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,2.03,0.4,1.9
+VIG-052,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,4.242,0.42,1.9
+VIG-053,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,4.301,0.42,1.9
+VIG-054,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,1.86,0.75,1.9
+VIG-055,Viga,Piso 2,360_Concrete-C30/37-XC1,0.25,3.263,0.55,1.9
+ENC-004,Enchimento,Piso 3,360_Concrete-C12/15-X0,1.43,0.28,0.059,0.0
+LAJ-013,Laje,Piso 3,360_Concrete-C30/37-XC1,26.65,15.165,0.2,1.15
+LAJ-014,Laje,Piso 3,360_Concrete-C30/37-XC1,10.59,10.37,0.22,1.0
+LAN-011,Lanço de escada,Piso 3,360_Concrete-C30/37-XC1,1.43,2.24,0.298,1.25
+LAN-012,Lanço de escada,Piso 3,360_Concrete-C30/37-XC1,1.43,2.24,0.318,1.25
+PAR-060,Parede,Piso 3,360_Concrete-C30/37-XC1,5.485,0.25,0.098,1.0
+PAR-061,Parede,Piso 3,360_Concrete-C30/37-XC1,5.485,0.25,2.718,1.0
+PAR-062,Parede,Piso 3,360_Concrete-C30/37-XC1,5.61,0.25,0.1,1.0
+PAR-063,Parede,Piso 3,360_Concrete-C30/37-XC1,5.61,0.25,2.85,1.0
+PAR-064,Parede,Piso 3,360_Concrete-C30/37-XC1,3.513,0.25,0.1,1.0
+PAR-065,Parede,Piso 3,360_Concrete-C30/37-XC1,3.513,0.25,2.85,1.0
+PAR-066,Parede,Piso 3,360_Concrete-C30/37-XC1,2.38,0.25,0.1,1.0
+PAR-067,Parede,Piso 3,360_Concrete-C30/37-XC1,2.38,0.25,2.85,1.0
+PAR-068,Parede,Piso 3,360_Concrete-C30/37-XC1,2.11,0.25,0.1,1.0
+PAR-069,Parede,Piso 3,360_Concrete-C30/37-XC1,2.11,0.25,2.85,1.0
+PAR-070,Parede,Piso 3,360_Concrete-C30/37-XC1,2.13,0.25,0.1,1.0
+PAR-071,Parede,Piso 3,360_Concrete-C30/37-XC1,2.13,0.25,2.85,1.0
+PAR-072,Parede,Piso 3,360_Concrete-C30/37-XC1,1.43,0.25,0.06,1.0
+PAT-006,Patamar de escada,Piso 3,360_Concrete-C30/37-XC1,3.263,1.297,0.2,1.25
+PIL-162,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-163,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.741,0
+PIL-164,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-165,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.85,0
+PIL-166,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-167,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.45,0
+PIL-168,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-169,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.45,0
+PIL-170,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-171,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-172,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-173,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-174,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-175,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.608,0
+PIL-176,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-177,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.85,0
+PIL-178,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-179,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-180,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-181,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.45,0
+PIL-182,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-183,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.45,0
+PIL-184,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-185,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-186,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-187,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-188,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-189,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-190,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-191,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.558,0
+PIL-192,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-193,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.63,0
+PIL-194,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-195,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-196,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-197,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.63,0
+PIL-198,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-199,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.63,0
+PIL-200,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-201,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-202,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-203,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-204,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-205,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.63,0
+PIL-206,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-207,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-208,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-209,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-210,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-211,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-212,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-213,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+PIL-214,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,0.1,0
+PIL-215,Pilar,Piso 3,360_Glulam-GL24h,0.25,0.6,2.65,0
+VIG-056,Viga,Piso 3,360_Concrete-C30/37-XC1,0.2,7.22,0.1,1.9
+VIG-057,Viga,Piso 3,360_Concrete-C30/37-XC1,0.2,6.219,0.3,1.9
+VIG-058,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,4.313,0.4,1.9
+VIG-059,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,4.313,0.4,1.9
+VIG-060,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,4.663,0.4,1.9
+VIG-061,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,4.038,0.4,1.9
+VIG-062,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,4.038,0.4,1.9
+VIG-063,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,4.213,0.4,1.9
+VIG-064,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,5.64,0.4,1.9
+VIG-065,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,5.507,0.4,1.9
+VIG-066,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,4.793,0.4,1.9
+VIG-067,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,5.29,0.2,1.9
+VIG-068,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,5.008,0.208,1.9
+VIG-069,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,6.5,0.2,1.9
+VIG-070,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,0.75,0.2,1.9
+VIG-071,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,2.031,0.4,1.9
+VIG-072,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,2.03,0.4,1.9
+VIG-073,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,4.242,0.42,1.9
+VIG-074,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,4.301,0.42,1.9
+VIG-075,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,1.86,0.75,1.9
+VIG-076,Viga,Piso 3,360_Concrete-C30/37-XC1,0.25,3.263,0.55,1.9
+ENC-005,Enchimento,Cobertura,360_Concrete-C12/15-X0,1.43,0.28,0.15,0.0
+LAJ-015,Laje,Cobertura,360_Concrete-C30/37-XC1,3.877,4.241,0.2,1.15
+LAJ-016,Laje,Cobertura,360_Concrete-C30/37-XC1,3.263,1.733,0.2,1.15
+LAJ-017,Laje,Cobertura,360_Concrete-C30/37-XC1,2.13,1.86,0.2,1.15
+LAJ-018,Laje,Cobertura,360_Concrete-C30/37-XC1,26.5,15.048,0.2,1.15
+LAJ-019,Laje,Cobertura,360_Concrete-C30/37-XC1,10.59,10.463,0.22,1.0
+PAR-073,Parede,Cobertura,360_Concrete-C30/37-XC1,16.171,0.2,0.225,1.0
+PAR-074,Parede,Cobertura,360_Concrete-C30/37-XC1,16.171,0.2,0.18,1.0
+PAR-075,Parede,Cobertura,360_Concrete-C30/37-XC1,17.17,0.2,0.219,1.0
+PAR-076,Parede,Cobertura,360_Concrete-C30/37-XC1,17.17,0.2,0.18,1.0
+PAR-077,Parede,Cobertura,360_Concrete-C30/37-XC1,10.642,0.2,0.396,1.0
+PAR-078,Parede,Cobertura,360_Concrete-C30/37-XC1,10.642,0.2,0.17,1.0
+PAR-079,Parede,Cobertura,360_Concrete-C30/37-XC1,2.06,0.2,0.4,1.0
+PAR-080,Parede,Cobertura,360_Concrete-C30/37-XC1,2.06,0.2,0.18,1.0
+PAR-081,Parede,Cobertura,360_Concrete-C30/37-XC1,13.258,0.2,0.4,1.0
+PAR-082,Parede,Cobertura,360_Concrete-C30/37-XC1,13.258,0.2,0.18,1.0
+PAR-083,Parede,Cobertura,360_Concrete-C30/37-XC1,8.36,0.2,0.4,1.0
+PAR-084,Parede,Cobertura,360_Concrete-C30/37-XC1,8.36,0.2,0.18,1.0
+PAR-085,Parede,Cobertura,360_Concrete-C30/37-XC1,1.06,0.2,0.4,1.0
+PAR-086,Parede,Cobertura,360_Concrete-C30/37-XC1,1.06,0.2,0.18,1.0
+PAR-087,Parede,Cobertura,360_Concrete-C30/37-XC1,18.34,0.2,0.387,1.0
+PAR-088,Parede,Cobertura,360_Concrete-C30/37-XC1,18.34,0.2,0.174,1.0
+PAR-089,Parede,Cobertura,360_Concrete-C30/37-XC1,7.47,0.2,0.4,1.0
+PAR-090,Parede,Cobertura,360_Concrete-C30/37-XC1,7.47,0.2,0.18,1.0
+PAR-091,Parede,Cobertura,360_Concrete-C30/37-XC1,6.469,0.2,0.4,1.0
+PAR-092,Parede,Cobertura,360_Concrete-C30/37-XC1,6.469,0.2,0.18,1.0
+PAR-093,Parede,Cobertura,360_Concrete-C30/37-XC1,5.485,0.25,0.195,1.0
+PAR-094,Parede,Cobertura,360_Concrete-C30/37-XC1,5.485,0.25,1.817,1.0
+PAR-095,Parede,Cobertura,360_Concrete-C30/37-XC1,5.61,0.25,0.2,1.0
+PAR-096,Parede,Cobertura,360_Concrete-C30/37-XC1,5.61,0.25,1.798,1.0
+PAR-097,Parede,Cobertura,360_Concrete-C30/37-XC1,3.513,0.25,0.2,1.0
+PAR-098,Parede,Cobertura,360_Concrete-C30/37-XC1,3.513,0.25,0.538,1.0
+PAR-099,Parede,Cobertura,360_Concrete-C30/37-XC1,2.38,0.25,0.2,1.0
+PAR-100,Parede,Cobertura,360_Concrete-C30/37-XC1,2.38,0.25,1.75,1.0
+PAR-101,Parede,Cobertura,360_Concrete-C30/37-XC1,2.11,0.25,0.2,1.0
+PAR-102,Parede,Cobertura,360_Concrete-C30/37-XC1,2.11,0.25,1.75,1.0
+PAR-103,Parede,Cobertura,360_Concrete-C30/37-XC1,2.13,0.25,0.2,1.0
+PAR-104,Parede,Cobertura,360_Concrete-C30/37-XC1,2.13,0.25,1.75,1.0
+VIG-077,Viga,Cobertura,360_Concrete-C30/37-XC1,0.25,4.613,0.4,1.9
+VIG-078,Viga,Cobertura,360_Concrete-C30/37-XC1,0.25,4.913,0.4,1.9
+VIG-079,Viga,Cobertura,360_Concrete-C30/37-XC1,0.25,5.088,0.4,1.9
+VIG-080,Viga,Cobertura,360_Concrete-C30/37-XC1,0.25,4.638,0.4,1.9
+VIG-081,Viga,Cobertura,360_Concrete-C30/37-XC1,0.25,4.638,0.4,1.9
+VIG-082,Viga,Cobertura,360_Concrete-C30/37-XC1,0.25,4.638,0.4,1.9
+VIG-083,Viga,Cobertura,360_Concrete-C30/37-XC1,0.25,5.29,0.2,1.9
+VIG-084,Viga,Cobertura,360_Concrete-C30/37-XC1,0.25,5.249,0.198,1.9
+VIG-085,Viga,Cobertura,360_Concrete-C30/37-XC1,0.25,6.5,0.2,1.9
+VIG-086,Viga,Cobertura,360_Concrete-C30/37-XC1,0.25,0.75,0.2,1.9
+VIG-087,Viga,Cobertura,360_Concrete-C30/37-XC1,0.25,1.86,0.65,1.9
+VIG-088,Viga,Cobertura,360_Concrete-C30/37-XC1,0.25,3.263,0.45,1.9
